@@ -1,5 +1,16 @@
-2 buttons 5 red leds 5 green leds wires 12 resistors Arduino Uno 2 servomotors 1 protoboard
+2 Buttons 
+5 Red leds 
+5 Green leds 
+Wires 
+12 Resistors 
+Arduino Uno 
+2 Servomotors 
+1 Protoboard
 
-Inputs: Buttons
+Inputs: 
+2 Buttons
 
-Outputs: LEDS Servomotor
+Outputs: 
+5 Red LEDS 
+5 Green LEDS 
+2 Servomotors
