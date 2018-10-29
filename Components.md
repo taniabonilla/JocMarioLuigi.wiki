@@ -6,7 +6,7 @@ Wires
 Arduino Uno 
 2 Servomotors 
 1 Protoboard
-![](https://github.com/taniabonilla/Mario-Luigi/blob/master/12615-01_x700.jpg)
+
 
 Inputs: 
 2 Buttons
