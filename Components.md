@@ -7,6 +7,7 @@ Arduino Uno
 2 Servomotors 
 1 Protoboard
 
+
 Inputs: 
 2 Buttons
 
