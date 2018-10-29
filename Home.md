@@ -3,6 +3,7 @@
 Description:
 
 "Mario & Luigi" is a game which two participants must push a button as fast as they can racing in a competition in order to turn on all the leds faster than the other participant.
+![](https://github.com/taniabonilla/JocMarioLuigi/blob/master/86642ED6-399F-4902-BDFA-09E5EE32385A.JPG)
 
 **How does it works?**
 
