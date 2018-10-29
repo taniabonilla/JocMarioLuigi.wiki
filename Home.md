@@ -2,7 +2,7 @@
 
 Description:
 
-"Mario & Luigi" is a game which two players must press a button as fast as they can racing like in a competition in order to turn ON all the leds faster than the other participant.
+"Mario & Luigi" is a game which two players must press a button as fast as they can racing like in a competition in order to turn ON all the leds faster than the other player.
 In this game, there are two players. Player 1 (team Luigi, the green one) and Player 2 (team Mario, the red one).
 
 ![](https://github.com/taniabonilla/JocMarioLuigi/blob/master/86642ED6-399F-4902-BDFA-09E5EE32385A.JPG)
