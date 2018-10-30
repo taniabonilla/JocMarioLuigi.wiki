@@ -1,1 +1,1 @@
-![](https://github.com/taniabonilla/JocMarioLuigi/blob/master/Captura%20de%20pantalla%202018-10-30%20a%20las%2013.47.18.png)
+![](https://github.com/taniabonilla/JocMarioLuigi/blob/master/diagrama%20de%20flow%20flow.jpg)
